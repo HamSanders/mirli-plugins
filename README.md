@@ -17,6 +17,34 @@ Start the Mirli app, then:
 /plugin install mirli --marketplace HamSanders/mirli-plugins
 ```
 
+## Claude Desktop, and other clients that only start commands
+
+Some MCP clients can only start a local command and talk to it over stdio.
+[`bridge/mirli-mcp.mjs`](./bridge/mirli-mcp.mjs) is a small script for them.
+It forwards every message to the Mirli app's MCP server, so all of Mirli's tools
+and their progress updates come through. It has no dependencies beyond Node 18
+or later. It sends nothing anywhere except the Mirli address.
+
+Clone this repo, then add Mirli to `claude_desktop_config.json`
+(Settings → Developer → Edit Config) and restart Claude Desktop:
+
+```json
+{
+  "mcpServers": {
+    "mirli": {
+      "command": "node",
+      "args": ["/absolute/path/to/mirli-plugins/bridge/mirli-mcp.mjs"]
+    }
+  }
+}
+```
+
+The Mirli app has to be running. Set `MIRLI_URL` in the entry's `env` if Mirli
+listens somewhere other than `http://127.0.0.1:17494/mcp`, and
+`MIRLI_API_TOKEN` if you started Mirli with an access token.
+
+`node bridge/test.mjs` checks the bridge against a running Mirli.
+
 ## Working on it
 
 The skills in `plugins/mirli/skills` are copies of `server/skills` in the Mirli
