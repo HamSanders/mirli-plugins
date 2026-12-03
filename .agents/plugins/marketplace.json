@@ -1,0 +1,20 @@
+{
+  "name": "mirli",
+  "interface": {
+    "displayName": "Mirli"
+  },
+  "plugins": [
+    {
+      "name": "mirli",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mirli"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

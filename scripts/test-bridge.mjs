@@ -2,7 +2,7 @@
 /**
  * Drives mirli-mcp.mjs the way an MCP client does, over stdio.
  *
- *   node bridge/test.mjs            needs the Mirli app running
+ *   node scripts/test-bridge.mjs            needs the Mirli app running
  *
  * Checks: initialize, tools/list (every tool has a title), a read-only
  * tools/call, and that a wrong address answers with a readable error instead
@@ -13,7 +13,7 @@ import { spawn } from "node:child_process";
 import { createInterface } from "node:readline";
 import { fileURLToPath } from "node:url";
 
-const BRIDGE = fileURLToPath(new URL("./mirli-mcp.mjs", import.meta.url));
+const BRIDGE = fileURLToPath(new URL("../plugins/mirli/bridge/mirli-mcp.mjs", import.meta.url));
 
 function start(env = {}) {
   const child = spawn(process.execPath, [BRIDGE], { env: { ...process.env, ...env }, stdio: ["pipe", "pipe", "pipe"] });

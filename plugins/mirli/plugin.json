@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mirli",
+  "version": "0.7.3",
+  "description": "Make sound effects, music and speech on your own computer with Mirli's open-weight models. Generates, voices and arranges audio through the Mirli app and returns WAV files.",
+  "author": {
+    "name": "Mirli",
+    "url": "https://mirli.app"
+  },
+  "homepage": "https://mirli.app/developers/",
+  "repository": "https://github.com/HamSanders/mirli-plugins",
+  "license": "MIT",
+  "keywords": ["audio", "sound-effects", "text-to-speech", "music", "local-ai", "game-audio"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Mirli",
+        "shortDescription": "Sound effects, music and speech made on your computer",
+        "longDescription": "Mirli runs open-weight audio models on your own GPU. This plugin connects to the Mirli app on your computer so you can ask for a sound effect, a voiced scene or a full sound pass over a game, and get WAV files back on disk. Needs the Mirli app, free from mirli.app, running on the same computer.",
+        "developerName": "Mirli",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://mirli.app",
+        "privacyPolicyURL": "https://mirli.app/docs/privacy/",
+        "defaultPrompt": [
+          "Use Mirli to make a heavy wooden door slamming in a stone corridor.",
+          "Use Mirli to do a sound pass on this game."
+        ]
+      }
+    }
+  }
+}
