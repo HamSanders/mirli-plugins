@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mirli": {
+      "type": "http",
+      "url": "${user_config.mirli_url}"
+    }
+  }
+}

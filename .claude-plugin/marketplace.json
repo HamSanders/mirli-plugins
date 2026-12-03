@@ -1,0 +1,17 @@
+{
+  "name": "mirli",
+  "owner": {
+    "name": "Mirli",
+    "url": "https://mirli.app"
+  },
+  "metadata": {
+    "description": "Plugins for Mirli, the local AI sound studio."
+  },
+  "plugins": [
+    {
+      "name": "mirli",
+      "source": "./plugins/mirli",
+      "description": "Make sound effects, music and speech on your own computer with Mirli's open-weight models."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "mirli",
+  "displayName": "Mirli",
+  "version": "0.7.3",
+  "description": "Make sound effects, music and speech on your own computer with Mirli's open-weight models. Claude generates, voices and arranges audio through the Mirli app and gets WAV files back.",
+  "author": {
+    "name": "Mirli",
+    "url": "https://mirli.app"
+  },
+  "homepage": "https://mirli.app/developers/",
+  "repository": "https://github.com/HamSanders/mirli-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://mirli.app/docs/privacy/",
+  "keywords": [
+    "audio",
+    "sound-effects",
+    "text-to-speech",
+    "music",
+    "local-ai",
+    "game-audio"
+  ],
+  "userConfig": {
+    "mirli_url": {
+      "type": "string",
+      "title": "Mirli MCP address",
+      "description": "Where the Mirli app's MCP server listens. Keep the default unless you changed Mirli's port or run it in Docker on another machine.",
+      "default": "http://127.0.0.1:17494/mcp"
+    }
+  }
+}
