@@ -4,13 +4,8 @@
     "mirli": {
       "type": "stdio",
       "command": "node",
-      "args": ["${PLUGIN_ROOT}/bridge/mirli-mcp.mjs"],
-      "cwd": "${PLUGIN_ROOT}",
-      "extensions": {
-        "com.openai": {
-          "auth": { "type": "none" }
-        }
-      }
+      "args": ["./bridge/mirli-mcp.mjs"],
+      "cwd": "."
     }
   }
 }

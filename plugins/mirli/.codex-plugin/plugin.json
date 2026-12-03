@@ -1,0 +1,11 @@
+{
+  "name": "mirli",
+  "version": "0.7.3",
+  "description": "Make sound effects, music and speech on your own computer with Mirli's open-weight models. Needs the Mirli app running.",
+  "author": { "name": "Mirli", "url": "https://mirli.app" },
+  "homepage": "https://mirli.app/developers/",
+  "repository": "https://github.com/HamSanders/mirli-plugins",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
